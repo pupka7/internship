@@ -1,4 +1,4 @@
-package module1;
+package ru.aston.hometask.module1;
 
 public final class Cat
 {
